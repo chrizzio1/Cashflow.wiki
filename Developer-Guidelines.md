@@ -7,3 +7,9 @@ Wie benutzen die CSS Namenskonventionen nach *BEM*:
 https://css-tricks.com/bem-101/
 
 Wir verwenden *LESS* als CSS-Preprocessor. 
+
+## Projektmanagement
+Wir verzichten weitestgehend auf externe Projektmanagementtools wie Jira oder Taiga. Stattdessen verwenden wir [ZenHub](https://www.zenhub.io/), welches nativ in GitHub integriert ist. 
+
+## Git-Workflow
+... [TODO]
