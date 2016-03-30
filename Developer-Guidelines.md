@@ -1,10 +1,9 @@
 ## AngularJS Styleguide
-Wir benutzen den Angular 1 Styleguide von Johnpapa:  
-https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md
+Wir benutzen den [Angular 1 Styleguide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md) von Johnpapa.  
 
 ## CSS 
-Wie benutzen die CSS Namenskonventionen nach *BEM*:  
-https://css-tricks.com/bem-101/
+Wie benutzen die CSS Namenskonventionen nach [BEM](https://css-tricks.com/bem-101/). 
+
 
 Wir verwenden *LESS* als CSS-Preprocessor. 
 
@@ -13,3 +12,5 @@ Wir verzichten weitestgehend auf externe Projektmanagementtools wie Jira oder Ta
 
 ## Git-Workflow
 ... [TODO]
+
+** Verbesserungsvorschläge sind gerne gesehen! :) **
