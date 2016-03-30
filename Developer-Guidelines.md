@@ -11,7 +11,7 @@ Wir verwenden *LESS* als CSS-Preprocessor.
 Wir verzichten weitestgehend auf externe Projektmanagementtools wie Jira oder Taiga. Stattdessen verwenden wir [ZenHub](https://www.zenhub.io/), welches nativ in GitHub integriert ist. 
 
 ## Git-Workflow
-... [TODO]
+Siehe [Development Workflow](https://github.com/chrizzio1/Cashflow/wiki/Development-Workflow).
 
 ---
 
