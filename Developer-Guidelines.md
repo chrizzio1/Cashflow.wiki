@@ -2,7 +2,7 @@
 Wir benutzen den [Angular 1 Styleguide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md) von Johnpapa.  
 
 ## CSS 
-Wie benutzen die CSS Namenskonventionen nach [BEM](https://css-tricks.com/bem-101/). 
+Wir benutzen die CSS Namenskonventionen nach [BEM](https://css-tricks.com/bem-101/). 
 
 
 Wir verwenden *LESS* als CSS-Preprocessor. 
