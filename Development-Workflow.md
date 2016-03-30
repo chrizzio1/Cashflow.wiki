@@ -1,4 +1,5 @@
-[TODO:  Git-Workflow]
+## Arbeit mit Branches
+*TODO:  Git-Workflow, Feature-branches, develop-branch, deployment, qs und so weiter und so fort...*
 
 ## Pull-Requests (PR)
 Nachfolgend ist ein grober Leitfaden für den Workflow mit Pull-Requests und Code-Reviews aufgeführt.
