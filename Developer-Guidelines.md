@@ -12,3 +12,5 @@ Wir verzichten weitestgehend auf externe Projektmanagementtools wie Jira oder Ta
 
 ## Git-Workflow
 ... [TODO]
+---
+**Verbesserungsvorschläge sind gerne gesehen! :)**
